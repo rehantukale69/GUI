@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/fatcharger/Projects/GUI/build/cmake_install.cmake",
+		"/home/fatcharger/Projects/GUI/build/msdfgen/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

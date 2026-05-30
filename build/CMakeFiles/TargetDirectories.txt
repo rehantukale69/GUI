@@ -1,0 +1,15 @@
+/home/fatcharger/Projects/GUI/build/CMakeFiles/main.dir
+/home/fatcharger/Projects/GUI/build/CMakeFiles/edit_cache.dir
+/home/fatcharger/Projects/GUI/build/CMakeFiles/rebuild_cache.dir
+/home/fatcharger/Projects/GUI/build/CMakeFiles/list_install_components.dir
+/home/fatcharger/Projects/GUI/build/CMakeFiles/install.dir
+/home/fatcharger/Projects/GUI/build/CMakeFiles/install/local.dir
+/home/fatcharger/Projects/GUI/build/CMakeFiles/install/strip.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/msdfgen-core.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/msdfgen-ext.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/edit_cache.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/rebuild_cache.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/list_install_components.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/install.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/install/local.dir
+/home/fatcharger/Projects/GUI/build/msdfgen/CMakeFiles/install/strip.dir
