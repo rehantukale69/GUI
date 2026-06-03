@@ -296,6 +296,30 @@ Shader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Shader.cpp.s
 .PHONY : Shader.cpp.s
 
+System.o: System.cpp.o
+.PHONY : System.o
+
+# target to build an object file
+System.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/System.cpp.o
+.PHONY : System.cpp.o
+
+System.i: System.cpp.i
+.PHONY : System.i
+
+# target to preprocess a source file
+System.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/System.cpp.i
+.PHONY : System.cpp.i
+
+System.s: System.cpp.s
+.PHONY : System.s
+
+# target to generate assembly for a file
+System.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/System.cpp.s
+.PHONY : System.cpp.s
+
 glad.o: glad.c.o
 .PHONY : glad.o
 
@@ -371,6 +395,9 @@ help:
 	@echo "... Shader.o"
 	@echo "... Shader.i"
 	@echo "... Shader.s"
+	@echo "... System.o"
+	@echo "... System.i"
+	@echo "... System.s"
 	@echo "... glad.o"
 	@echo "... glad.i"
 	@echo "... glad.s"

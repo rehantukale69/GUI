@@ -8,6 +8,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/main.dir/Object.cpp.o.d"
   "CMakeFiles/main.dir/Shader.cpp.o"
   "CMakeFiles/main.dir/Shader.cpp.o.d"
+  "CMakeFiles/main.dir/System.cpp.o"
+  "CMakeFiles/main.dir/System.cpp.o.d"
   "CMakeFiles/main.dir/glad.c.o"
   "CMakeFiles/main.dir/glad.c.o.d"
   "CMakeFiles/main.dir/main.cpp.o"

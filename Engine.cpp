@@ -966,6 +966,19 @@ void Engine::AddLayout(vec3 Location, vec2 Dimension, vec4 color,
   SetObjectVertices(&Vertexes);
 };
 
+vec3 Engine::ScreentoWorldPoint(vec2 location, float z0) {
+  vec3 final;
+
+  final.x = (-1) * z0 * tan(FOV / 2) * (SCR_WIDTH / SCR_HEIGHT) *
+            (2 * location.x / SCR_WIDTH - 1);
+
+  final.y = (-1) * z0 * tan(FOV / 2) * (1 - 2 * location.y / SCR_HEIGHT);
+
+  final.z = z0;
+
+  return final;
+};
+
 void Engine::Delete() {
 
   glDeleteVertexArrays(1, &VAO[0]);

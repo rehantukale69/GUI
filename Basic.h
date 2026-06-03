@@ -1,11 +1,11 @@
 #pragma once
 
-
+#include <cstdint>
 #include <fstream>
 #include <iostream>
 #include <math.h>
 #include <stdio.h>
-
+#include <vector>
 using namespace std;
 
 const unsigned int SCR_WIDTH = 1920;
@@ -54,6 +54,27 @@ struct Line {
   float Scale;
 
   bool Editable = 0;
+};
+
+struct text {
+
+  string text;
+  vec4 color;
+  float scale;
+
+  int type;
+  uint16_t id;
+};
+
+struct panel {
+  vec3 location;
+  vec2 dimension;
+  vec4 color;
+
+  int type;
+  uint16_t id;
+
+  vector<uint16_t> elements;
 };
 
 struct VerticesSystem {

@@ -6,6 +6,7 @@ main: \
   CMakeFiles/main.dir/Engine.cpp.o \
   CMakeFiles/main.dir/Object.cpp.o \
   CMakeFiles/main.dir/Shader.cpp.o \
+  CMakeFiles/main.dir/System.cpp.o \
   CMakeFiles/main.dir/main.cpp.o \
   CMakeFiles/main.dir/glad.c.o \
   msdfgen/libmsdfgen-ext.a \
@@ -78,6 +79,8 @@ CMakeFiles/main.dir/Engine.cpp.o:
 CMakeFiles/main.dir/Object.cpp.o:
 
 CMakeFiles/main.dir/Shader.cpp.o:
+
+CMakeFiles/main.dir/System.cpp.o:
 
 CMakeFiles/main.dir/main.cpp.o:
 

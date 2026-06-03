@@ -2,6 +2,7 @@
 #include "Engine.h"
 #include "Include/glad.h"
 #include "Object.h"
+#include "System.h"
 #include <GLFW/glfw3.h>
 #include <chrono>
 #include <fstream>
@@ -31,6 +32,10 @@ int main() {
 
   Render.SetupFrameBufferObject();
 
+  System GUI(&Render);
+
+  GUI.addlayout(0, (vec4){1, 1, 1, 1});
+
   while (Run) {
 
     if (glfwGetKey(Render.GetWindow(), GLFW_KEY_ESCAPE) == GLFW_PRESS) {
@@ -38,14 +43,18 @@ int main() {
       Run = false;
     }
 
-    Render.RenderText("Hemloo", (vec3){0, 0, -400}, (vec4){0, 0, 0, 1}, .25f);
+    /*  Render.RenderText("Hemloo", (vec3){0, 0, -400}, (vec4){0, 0, 0, 1},
+      .25f);
 
-    Render.RenderTexture((vec3){0, 0, -400}, (vec2){10, 10},
-                         (vec4){1.0, 1.0, 1.0, 1.0}, 1.0f, 0.0f,
-                         (vec2){0.0f, 0.0f}, nullptr);
+      Render.RenderTexture((vec3){0, 0, -400}, (vec2){10, 10},
+                           (vec4){1.0, 1.0, 1.0, 1.0}, 1.0f, 0.0f,
+                           (vec2){0.0f, 0.0f}, nullptr);
 
-    Render.AddLayout((vec3){0, 0, -400}, (vec2){100, 100},
-                     (vec4){1.0, 1.0, 1.0, 1.0}, 0.0f);
+      Render.AddLayout((vec3){0, 0, -400}, (vec2){100, 100},
+                       (vec4){1.0, 1.0, 1.0, 1.0}, 0.0f); */
+
+    GUI.update();
+    GUI.render();
 
     Render.Update({0.0f, 0.0f, 0.0f});
 

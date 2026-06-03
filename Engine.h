@@ -130,6 +130,8 @@ public:
   vec3 *ReturnCameraPos() { return &CameraPos; };
   float *ReturnGodRaysDensity() { return &GodRaysDensity; }
 
+  vec3 ScreentoWorldPoint(vec2 location, float z0);
+
   float TexelFactor = 1;
   float BloomStrength = 1;
   float BrightnessThreeshold = 1.0f;
