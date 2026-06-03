@@ -120,7 +120,7 @@ public:
   void Update(vec3 color);
   void SetObjectVertices(Vertex (*vertexes)[4]);
   void SetEmissiveObjectVertices(Vertex (*vertexes)[4]);
-  void Render();
+  void Render(vec3 color);
   void Delete();
 
   GLFWwindow *GetWindow();

@@ -561,7 +561,7 @@ void Engine::Update(vec3 color) {
   glUniform3f(ColorShaderLocation, LightColor.x, LightColor.y, LightColor.z);
 }
 
-void Engine::Render() {
+void Engine::Render(vec3 color) {
 
   // glfwMakeContextCurrent(window);
 
@@ -615,7 +615,7 @@ void Engine::Render() {
   glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 
   RenderProgram.Use();
-  glClearColor(0.1f, 0.1f, 0.1f, 1.0f);
+  glClearColor(color.x, color.y, color.z, 1.0f);
   glClear(GL_COLOR_BUFFER_BIT);
 
   glEnable(GL_BLEND);
@@ -970,9 +970,9 @@ vec3 Engine::ScreentoWorldPoint(vec2 location, float z0) {
   vec3 final;
 
   final.x = (-1) * z0 * tan(FOV / 2) * (SCR_WIDTH / SCR_HEIGHT) *
-            (2 * location.x / SCR_WIDTH - 1);
+            (2 * location.x / SCR_WIDTH);
 
-  final.y = (-1) * z0 * tan(FOV / 2) * (1 - 2 * location.y / SCR_HEIGHT);
+  final.y = (-1) * z0 * tan(FOV / 2) * (2 * location.y / SCR_HEIGHT);
 
   final.z = z0;
 

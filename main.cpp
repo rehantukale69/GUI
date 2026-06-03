@@ -58,7 +58,7 @@ int main() {
 
     Render.Update({0.0f, 0.0f, 0.0f});
 
-    Render.Render();
+    Render.Render({0.0f, 0.0f, 0.0f});
   }
 
   Render.Delete();

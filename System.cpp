@@ -75,16 +75,16 @@ void System::render() {
 
   for (int i = 0; i < panelids[0].size(); ++i) {
 
-    vec2 dimension = {SCR_WIDTH, 30};
-    vec2 location = {
-        0.0f,
-        (dimension.y / 2) - (SCR_HEIGHT / 2) + dimension.y * i,
-    };
+    vec2 dimension = (vec2){30, SCR_WIDTH};
+    vec2 location = (vec2){0.0f, SCR_HEIGHT / 2};
     layout[0][panelids[0][i]].location =
         API->ScreentoWorldPoint(location, -400);
-    layout[0][panelids[0][i]].dimension = dimension;
+    layout[0][panelids[0][i]].dimension =
+        (vec2){API->ScreentoWorldPoint(dimension, -400).x,
+               API->ScreentoWorldPoint(dimension, -400).y};
 
-    API->AddLayout(layout[0][panelids[0][i]].location, (vec2){60, 30},
+    API->AddLayout(layout[0][panelids[0][i]].location,
+                   layout[0][panelids[0][i]].dimension,
                    layout[0][panelids[0][i]].color, 50);
   }
 };
