@@ -1,0 +1,15 @@
+#version 460 core
+out vec4 FragColor;
+in vec2 TexCoord;
+
+uniform sampler2D SceneTexture;
+
+void main()
+{
+    vec3 scene = texture(SceneTexture, TexCoord).rgb;
+    vec3 color = scene;
+
+    FragColor = vec4(color, 1.0);
+
+    
+}

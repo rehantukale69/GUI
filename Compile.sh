@@ -1,0 +1,1 @@
+g++ *.cpp glad.c lunasvg/source/*.cpp lunasvg/plutovg/source/*.c -Ilunasvg/include -Ilunasvg/plutovg/include  -Iinclude -I/usr/include/freetype2 -o main.exe  -lglfw -lGLEW -lGL -lX11 -lpthread -lXrandr -ldl -lfreetype -lm

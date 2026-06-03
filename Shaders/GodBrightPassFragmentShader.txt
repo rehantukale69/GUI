@@ -1,0 +1,21 @@
+#version 460 core
+
+in vec2 TexCoord;
+uniform sampler2D SceneTexture;
+uniform float Radius;
+uniform vec2 LightLocation;
+
+out vec4 FragColor;
+
+void main()
+{
+    vec3 texData = texture(SceneTexture, TexCoord).rgb;
+   // texData = max(texData, vec3(0.0));
+
+    float distance = length(gl_FragCoord.xy - LightLocation.xy );
+
+    if (Radius < distance) discard;
+    
+
+    FragColor = vec4(texData, 1.0);
+}
